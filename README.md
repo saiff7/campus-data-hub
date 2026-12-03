@@ -1,5 +1,7 @@
 # campus-data-hub
 
+**College admissions and student-information systems disagree about the same students, and every report built on them inherits the errors. campus-data-hub is a SQL Server platform that loads, matches, reconciles and audits that data nightly. Result: 18 data-quality rules, 6 reports and 4 scheduled jobs, covered by 131 tSQLt and 135 pytest tests.**
+
 **Campus Data Operations & Compliance Hub**: a SQL Server data platform that simulates a
 community college's admissions-to-student data operations, built entirely on synthetic data.
 
